@@ -82,4 +82,4 @@ The command above, if it runs successfully, will initiate the generation of a zk
 
 The guest program run inside the zkVM can be found in `methods/guest/src/main.rs` and `methods/guest/src/lib.rs`. This code takes the private key of the taproot address and a public evm address (both encoded using the ethereum abi), and outputs the derived the bech32m address. The evm address is passed through unprocessed. Note that in production you wouldn't want to do this, since you'd assume that the host is an untrusted component.
 
-The code for extracting the private key associated with an address can be found in `taproot-prover/src/main.rs`. Note that this is not very straightforward, since with descriptor wallets the rpc commands for dumping private addresses do not work.
+The code for extracting the private key associated with an address can be found in `taproot-prover/src/main.rs`. Note that this is not very straightforward, since with descriptor wallets the rpc commands for dumping private addresses do not work.cache warmup 2
